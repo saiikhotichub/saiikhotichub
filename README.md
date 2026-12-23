@@ -1,40 +1,33 @@
-# Hi, I'm Messiah (Sai) 👋
+# Hi, I'm Sai
 
-**Founder & Executive Producer, [Saiikhotic Network](https://beacons.ai/saiikhotic)** · Chicago
+**Founder & Executive Producer, Saiikhotic Network | Creative Technologist | Streaming Educator | AI Visionarian** · Chicago
 
-I educate and entertain: I teach people to build their stream and content setup from zero, and I produce live shows that feel like TV,
-with AI systems I built running the production behind them.
-I design the systems, write the specs and safety rules, and direct AI coding agents (Claude Code) to build them,
-then test everything in my own daily work.
+> "When we allow our light to shine, we unconsciously give others the permission to do the same."
 
-- 🎬 Created and hosted a Family Feud-style TikTok LIVE show with a custom buzzer system and broadcast-style board
-- 📺 Teach streaming setup and production on TikTok as **[@saiikhotic](https://www.tiktok.com/@saiikhotic)** (*Sai's Declassified Streamer Survival Guide*, 13.9K followers, 200K+ likes, 17.1K across platforms)
-- 🤖 Run my content operation with a team of AI agents and an LLM council I designed
-- 📊 B.S. Economics, Northern Illinois University: I measure everything I make
+I run The Saiikhotic Network, a live game show network on TikTok. I coded my own game boards and control panels for it, along with the companion app and the player queue that brings people into the show. I build with AI coding agents, and I pride myself on structure and systems.
 
-## What I've built
+I also teach people to build their stream and content setup from zero. My degree is a B.S. in Economics from Northern Illinois University, and I do data analysis in Excel, R and SQL.
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[Warehouse](https://github.com/messiahmartin62-create/portfolio/tree/main/ai-automation/warehouse)** | Local-first app that plans my week and recording days and lets me direct five AI agents and an LLM council from one place. 207 automated tests. | Node.js · SQLite · Claude Code |
-| **[Creator Workflow HQ](https://github.com/messiahmartin62-create/portfolio/tree/main/ai-automation/creator-workflow-hq)** | AI agents that scout video ideas, write scripts in my voice, edit raw clips into drafts and audit my accounts, each with scoped permissions. | Claude Code · Python · ffmpeg · WhisperX |
-| **[LLM Council](https://github.com/messiahmartin62-create/portfolio/tree/main/ai-automation/llm-council)** | Five AI advisors with opposing roles answer a question, review each other anonymously, and a chairman turns it into next steps. | Prompt engineering · Multi-agent orchestration |
-| **[Motion Studio](https://github.com/messiahmartin62-create/portfolio/tree/main/ai-automation/motion-studio)** | On-brand motion graphics timed to my speech, rendered and layered onto edits automatically. | Remotion · React · TypeScript |
-| **[Game Show Overlays for OBS](https://github.com/messiahmartin62-create/portfolio/tree/main/ai-automation/family-feud-obs)** | Keyboard-driven control panel and TV-style board for live game shows, with spreadsheet question packs and a full rules engine. | JavaScript · Web Audio API · OBS Studio |
+[![Family Feud-style game on stream](https://raw.githubusercontent.com/saiikhotichub/saiikhotic-network/main/family-feud/shots/03-answers-revealed.png)](https://github.com/saiikhotichub/saiikhotic-network)
 
-Source code for these is private. Each link is a case study covering the problem, the architecture and the hard parts.
+## See the work
 
-## Data analysis
-
-**[Data Analyst Portfolio →](https://messiahmartin62-create.github.io/portfolio/)** Seven end-to-end analyses in Excel, R and SQL,
-plus an econometrics project (OLS wage regression with hand-derived robust standard errors).
+- [The Saiikhotic Network showcase](https://github.com/saiikhotichub/saiikhotic-network): the games, the app, the website, the commercials and the AI systems, in pictures
+- [Data analyst portfolio](https://saiikhotichub.github.io/portfolio/): Excel, R, SQL and econometrics projects
+- [AI & Automation case studies](https://github.com/saiikhotichub/portfolio/tree/main/ai-automation): the problem, the build and the hard parts
+- [saiikhoticnetwork.live](https://saiikhoticnetwork.live): see what's on tonight and get in line
 
 ## Tools I use
 
-`Claude Code` `OBS Studio` `CapCut` `Remotion` `ffmpeg` `Node.js` `SQLite` `Python` `Excel` `R` `SQL`
+Claude Code, OBS Studio, CapCut, Remotion, ffmpeg, Node.js, SQLite, Python, Excel, R and SQL
 
 ## Work with me
 
 Brands, creators and teams: streaming setups, live show production, content strategy and AI content workflows.
 
-📧 saiikhotic@gmail.com · [LinkedIn](https://www.linkedin.com/in/messiah-martin-24a263263) · [Beacons](https://beacons.ai/saiikhotic) · [TikTok](https://www.tiktok.com/@saiikhotic)
+- Email: saiikhotic@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/messiah-martin-24a263263)
+- [Beacons](https://beacons.ai/saiikhotic)
+- [TikTok](https://www.tiktok.com/@saiikhotic)
+
+I built The Saiikhotic Network to be the bridge from your phone to a real TV stage, and to a community where like-minded individuals from all walks of life become friends.
